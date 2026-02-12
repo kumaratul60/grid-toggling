@@ -1,7 +1,4 @@
 .App {
   font-family: sans-serif;
   text-align: center;
-  display: grid;
-  grid-template-columns: repeat(3, 60px);
-  gap: 8px;
 }

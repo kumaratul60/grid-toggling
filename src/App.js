@@ -1,6 +1,7 @@
 import { useState } from "react";
+import { getRandomHexColor } from "./randonColor";
 
-const COLORS = ["red", "blue", "green", "orange", "purple"];
+// const COLORS = ["red", "blue", "green", "orange", "purple"];
 const SIZE = 9;
 
 export default function Grid() {
@@ -8,7 +9,8 @@ export default function Grid() {
   const [order, setOrder] = useState([]);
   const [locked, setLocked] = useState(false);
 
-  const randomColor = () => COLORS[Math.floor(Math.random() * COLORS.length)];
+  // const randomColor = () => COLORS[Math.floor(Math.random() * COLORS.length)];
+  const randomColor = getRandomHexColor;
 
   const handleClick = (i) => {
     if (grid[i] !== "white" || locked) return;
